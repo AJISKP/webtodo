@@ -14,9 +14,6 @@ st.checkbox("buy blue", on_change=new_todo, key='blue')
 st.text_input(label="Enter your name", placeholder="Enter your name", on_change=new_todo, key='todo')
 print("hello")
 
-if st.session_state["blue"]:
-    print("DD")
-    st.rerun()
 
 
 
